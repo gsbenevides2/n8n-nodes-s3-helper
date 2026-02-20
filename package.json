@@ -1,0 +1,57 @@
+{
+	"name": "@gsbenevides2/n8n-nodes-s3-helper",
+	"version": "1.0.0",
+	"description": "n8n community node for S3 Helper integration",
+	"license": "MIT",
+	"homepage": "https://github.com/gsbenevides2/n8n-nodes-s3-helper",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"s3",
+		"helper",
+		"storage",
+		"aws"
+	],
+	"author": {
+		"name": "Guilherme da Silva Benevides",
+		"email": "git@gui.dev.br"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/gsbenevides2/n8n-nodes-s3-helper.git"
+	},
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"nodes": [
+			"dist/nodes/S3Helper/S3Helper.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^19.0.4",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"dependencies": {
+		"@aws-sdk/client-s3": "^3.994.0",
+		"@aws-sdk/s3-request-presigner": "^3.994.0"
+	}
+}
